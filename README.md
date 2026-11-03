@@ -3,65 +3,105 @@
 </h1>
 
 <h3 align="center">
-Aspiring AI Agentic Engineer
+Aspiring AI Agentic Engineer | AI & Information Systems Research
 </h3>
 
----
-
-## About Me
-
-I am a Computer Science graduate with a Master’s in Data Intelligence, building my path toward software engineering and AI systems research. 
-
-My work focuses on Python programming, data pipelines, database engineering, and designing structured architectures. I am currently researching and building memory management systems for autonomous AI agents.
+<p align="center">
+Building intelligent AI systems, exploring agent memory architectures, and developing data-driven applications.
+</p>
 
 ---
 
-# 🤖 Current AI Research Project
+## 👨‍💻 About Me
 
-## Designing a Knowledge Graph Memory Engine for Persistent Context in AI Agents
+I am a Computer Science graduate with an MSc in Marketing Analytics and Data Intelligence. My background combines software fundamentals, programming, databases, and data engineering with an interest in building intelligent AI systems.
 
-Building a Python-based knowledge graph memory framework designed to solve context loss and memory drift in multi-step AI agent workflows.
+I am developing my skills in AI agentic engineering, with a focus on Python, LLM-powered applications, agent workflows, and persistent memory. My research interests lie at the intersection of generative AI, Information Systems, and organisational knowledge management.
 
-### Key Focus Areas
-- **Automated Ingestion:** Converting raw agent interaction logs into structured graph triples.
-- **Graph State Persistence:** Utilizing graph database schemas (Neo4j / NetworkX) for relational retrieval.
-- **Memory Evolution & Pruning:** Implementing rules for temporal decay and entity alias resolution.
-
-🔗 **Repository:** [Research Workspace / Coming Soon]
+I aim to build AI agents that retain context, retrieve relevant information, and support reliable decision-making across multi-step tasks.
 
 ---
 
-# 📊 Data Engineering & Analytics Projects
+## 🤖 AI Research
 
-## 🐍 Web Scraping RemoteOK Project
-Built a Python web scraping pipeline to extract, clean, and structure remote technology job listings.  
-🔗 **Repository:** [WEBSCRAPING-REMOTEOK.COM-PROJECT](https://github.com/Divsupport/WEBSCRAPING-REMOTEOK.COM-PROJECT)
+### When Does Generative AI Improve Organisational Knowledge Retrieval?
 
-## 📈 Churn Analysis Using SQL Server & Power BI
-Analyzed relational telecom datasets using SQL queries and built operational Power BI dashboards.  
-🔗 **Repository:** [Churn-Analysis-Project-Using-SQL-server-Power-BI](https://github.com/Divsupport/Churn-Analysis-Project-Using-SQL-server-Power-BI)
+**Design Principles for Adaptive Knowledge Management Systems**
 
-## ⚙️ AdventureWorks Data Engineering Pipeline
-Engineered cloud-style data workflows and structured relational datasets[cite: 10].  
-🔗 **Repository:** [AdventureWorks-Data-Engineering-Pipeline-Project](https://github.com/Divsupport/AdventureWorks-Data-Engineering-Pipeline-Project)
+My research explores how generative AI improves organisational knowledge retrieval, retention, and reuse.
 
-## 📞 Call Center Operations Dashboard
-Developed an operational analytics dashboard monitoring workforce performance metrics[cite: 10].  
-🔗 **Repository:** [Call-Center-Operations-Dashboard-Power-BI-Analysis-for-Service-Spot](https://github.com/Divsupport/Project-Title-Call-Center-Operations-Dashboard-Power-BI-Analysis-for-Service-Spot)
+I am interested in adaptive knowledge management systems that combine retrieval-augmented generation (RAG) with time-aware knowledge-graph memory. The goal is to address context loss, maintain accurate organisational knowledge as information changes, and improve retrieval accuracy and user trust.
 
----
+**Research interests:**
 
-# 🎓 Education
-
-- 🎓 **MSc Marketing Analytics & Data Intelligence**  
-  Paris School of Business, France[cite: 9, 12]
-
-- 🎓 **BSc Computer Science**  
-  Tansian University, Nigeria[cite: 9, 11]
+* Generative AI and AI agent memory
+* Knowledge graphs and persistent context
+* Retrieval-Augmented Generation (RAG)
+* Organisational knowledge management
+* Adaptive information systems
+* Design Science Research
 
 ---
 
-# 🛠 Technologies & Tools
+## 🧠 Current AI Engineering Project
+
+### Knowledge Graph Memory Engine for Persistent Context in AI Agents
+
+Exploring a Python-based knowledge graph memory framework to address context loss and memory drift in multi-step AI agent workflows.
+
+**Key focus areas:**
+
+* **Memory Ingestion:** Structuring information from agent interactions into entities and relationships.
+* **Knowledge Graphs:** Representing connected information for relational retrieval.
+* **Persistent Memory:** Maintaining useful context across agent sessions.
+* **Memory Evolution:** Exploring temporal updates, entity resolution, and memory pruning.
+* **Agent Retrieval:** Investigating how structured memory improves context retrieval and response quality.
+
+**Technologies under exploration:** Python, Neo4j, NetworkX, LLMs, and RAG.
+
+🔗 **Repository:** Research Workspace / Coming Soon
+
+---
+
+## 📊 Data Engineering & Analytics Projects
+
+### 🐍 Web Scraping RemoteOK
+
+Built a Python web scraping pipeline to extract, clean, and structure remote technology job listings.
+
+🔗 [View Repository](https://github.com/Divsupport/WEBSCRAPING-REMOTEOK.COM-PROJECT)
+
+### 📈 Churn Analysis Using SQL Server & Power BI
+
+Analyzed telecom datasets using SQL and developed Power BI dashboards to explore customer churn and operational trends.
+
+🔗 [View Repository](https://github.com/Divsupport/Churn-Analysis-Project-Using-SQL-server-Power-BI)
+
+### ⚙️ AdventureWorks Data Engineering Pipeline
+
+Worked on data workflows and relational dataset processing using data engineering tools and techniques.
+
+🔗 [View Repository](https://github.com/Divsupport/AdventureWorks-Data-Engineering-Pipeline-Project)
+
+### 📞 Call Center Operations Dashboard
+
+Developed a Power BI dashboard to monitor call center operations and workforce performance metrics.
+
+🔗 [View Repository](https://github.com/Divsupport/Project-Title-Call-Center-Operations-Dashboard-Power-BI-Analysis-for-Service-Spot)
+
+---
+
+## 🎓 Education
+
+* **MSc Marketing Analytics & Data Intelligence**
+  Paris School of Business, France
+
+* **BSc Computer Science**
+  Tansian University, Nigeria
+
+---
+
+## 🛠 Technologies & Tools
 
 <p align="left">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -74,8 +114,8 @@ Developed an operational analytics dashboard monitoring workforce performance me
 
 ---
 
-# 📫 Contact
+## 📫 Contact
 
-- 📧 **Email:** justdatawuld@gmail.com
-- 💼 **LinkedIn:** [linkedin.com/in/divine-oguamanam-a21765337](https://linkedin.com/in/divine-oguamanam-a21765337)
-- 🐦 **Twitter/X:** [twitter.com/syskko](https://twitter.com/syskko)
+* 📧 **Email:** [justdatawuld@gmail.com](mailto:justdatawuld@gmail.com)
+* 💼 **LinkedIn:** [divine-oguamanam](https://linkedin.com/in/divine-oguamanam-a21765337)
+* 🐦 **Twitter/X:** [@syskko](https://twitter.com/syskko)
