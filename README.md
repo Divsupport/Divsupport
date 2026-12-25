@@ -1,121 +1,72 @@
-<h1 align="center">
-  Hi 👋, I'm <span style="color:#0078D4;">Divine Oguamanam</span>
-</h1>
+# Divine Oguamanam
 
-<h3 align="center">
-Aspiring AI Agentic Engineer | AI & Information Systems Research
-</h3>
+AI engineer in training, working on LLM applications, retrieval and agent memory.
+Computer Science graduate with an MSc in Marketing Analytics and Data Intelligence.
 
-<p align="center">
-Building intelligent AI systems, exploring agent memory architectures, and developing data-driven applications.
-</p>
+## About
 
----
+I studied Computer Science and then moved into data: SQL, pipelines, dashboards and analytics.
+I now build LLM-powered applications in Python. I'm mostly interested in retrieval, evaluation,
+and how AI agents keep and reuse context over long tasks.
 
-## 👨‍💻 About Me
+My research question is a practical one: when does generative AI actually help an organisation
+find and reuse what it already knows, and when does it get in the way?
 
-I am a Computer Science graduate with an MSc in Marketing Analytics and Data Intelligence. My background combines software fundamentals, programming, databases, and data engineering with an interest in building intelligent AI systems.
+## Featured project
 
-I am developing my skills in AI agentic engineering, with a focus on Python, LLM-powered applications, agent workflows, and persistent memory. My research interests lie at the intersection of generative AI, Information Systems, and organisational knowledge management.
+### LumiLearn
+An AI study app, live at [lumilearn.syskko.com](https://lumilearn.syskko.com).
 
-I aim to build AI agents that retain context, retrieve relevant information, and support reliable decision-making across multi-step tasks.
+Students upload a course and get quizzes, spaced-repetition practice cards, and a tutor that
+answers from their own documents. The tutor cites the page and the exact sentence it used, and
+every citation is checked in code before it is shown.
 
----
+- Python, Starlette, PostgreSQL, background workers with a database job queue
+- Hybrid retrieval (TF-IDF and multilingual embeddings, reciprocal rank fusion)
+- LLM through OpenRouter, Ollama for local development, structured output with Pydantic
+- Stripe subscriptions, email login codes, GDPR data export and account deletion
+- Docker on a VPS, GitHub Actions tests, a 42-question evaluation set for retrieval and answers
 
-## 🤖 AI Research
+[Repository](https://github.com/Divsupport/lumilearn)
 
-### When Does Generative AI Improve Organisational Knowledge Retrieval?
+## Research
 
-**Design Principles for Adaptive Knowledge Management Systems**
+**When does generative AI improve organisational knowledge retrieval?**
+Design principles for adaptive knowledge management systems.
 
-My research explores how generative AI improves organisational knowledge retrieval, retention, and reuse.
+I'm looking at systems that combine retrieval-augmented generation with time-aware
+knowledge-graph memory. The aim is to keep organisational knowledge accurate as it changes,
+reduce context loss, and make answers easier to trust. The method is Design Science Research.
 
-I am interested in adaptive knowledge management systems that combine retrieval-augmented generation (RAG) with time-aware knowledge-graph memory. The goal is to address context loss, maintain accurate organisational knowledge as information changes, and improve retrieval accuracy and user trust.
+Topics: RAG, knowledge graphs, agent memory, knowledge management, information systems.
 
-**Research interests:**
+## In progress
 
-* Generative AI and AI agent memory
-* Knowledge graphs and persistent context
-* Retrieval-Augmented Generation (RAG)
-* Organisational knowledge management
-* Adaptive information systems
-* Design Science Research
+### Knowledge graph memory for AI agents
+A Python framework that stores what an agent learns as entities and relationships, so the
+context survives across sessions. Current work covers ingestion, entity resolution, updates
+over time, pruning old memory, and measuring whether graph retrieval improves answers.
 
----
+Stack: Python, Neo4j, NetworkX, LLMs. Repository coming soon.
 
-## 🧠 Current AI Engineering Project
+## Data projects
 
-### Knowledge Graph Memory Engine for Persistent Context in AI Agents
+- [RemoteOK job scraper](https://github.com/Divsupport/WEBSCRAPING-REMOTEOK.COM-PROJECT): a Python pipeline that collects, cleans and structures remote tech job listings.
+- [Telecom churn analysis](https://github.com/Divsupport/Churn-Analysis-Project-Using-SQL-server-Power-BI): SQL Server analysis and Power BI dashboards on customer churn.
+- [AdventureWorks data pipeline](https://github.com/Divsupport/AdventureWorks-Data-Engineering-Pipeline-Project): relational data processing and pipeline work on the AdventureWorks dataset.
+- [Call center operations dashboard](https://github.com/Divsupport/Project-Title-Call-Center-Operations-Dashboard-Power-BI-Analysis-for-Service-Spot): a Power BI dashboard for call volumes and staff performance.
 
-Exploring a Python-based knowledge graph memory framework to address context loss and memory drift in multi-step AI agent workflows.
+## Education
 
-**Key focus areas:**
+- MSc Marketing Analytics and Data Intelligence, Paris School of Business, France
+- BSc Computer Science, Tansian University, Nigeria
 
-* **Memory Ingestion:** Structuring information from agent interactions into entities and relationships.
-* **Knowledge Graphs:** Representing connected information for relational retrieval.
-* **Persistent Memory:** Maintaining useful context across agent sessions.
-* **Memory Evolution:** Exploring temporal updates, entity resolution, and memory pruning.
-* **Agent Retrieval:** Investigating how structured memory improves context retrieval and response quality.
+## Tools
 
-**Technologies under exploration:** Python, Neo4j, NetworkX, LLMs, and RAG.
+Python, SQL, PostgreSQL, SQL Server, Power BI, Neo4j, Docker, Git, Linux, Stripe API, OpenAI-compatible LLM APIs
 
-🔗 **Repository:** Research Workspace / Coming Soon
+## Contact
 
----
-
-## 📊 Data Engineering & Analytics Projects
-
-### 🐍 Web Scraping RemoteOK
-
-Built a Python web scraping pipeline to extract, clean, and structure remote technology job listings.
-
-🔗 [View Repository](https://github.com/Divsupport/WEBSCRAPING-REMOTEOK.COM-PROJECT)
-
-### 📈 Churn Analysis Using SQL Server & Power BI
-
-Analyzed telecom datasets using SQL and developed Power BI dashboards to explore customer churn and operational trends.
-
-🔗 [View Repository](https://github.com/Divsupport/Churn-Analysis-Project-Using-SQL-server-Power-BI)
-
-### ⚙️ AdventureWorks Data Engineering Pipeline
-
-Worked on data workflows and relational dataset processing using data engineering tools and techniques.
-
-🔗 [View Repository](https://github.com/Divsupport/AdventureWorks-Data-Engineering-Pipeline-Project)
-
-### 📞 Call Center Operations Dashboard
-
-Developed a Power BI dashboard to monitor call center operations and workforce performance metrics.
-
-🔗 [View Repository](https://github.com/Divsupport/Project-Title-Call-Center-Operations-Dashboard-Power-BI-Analysis-for-Service-Spot)
-
----
-
-## 🎓 Education
-
-* **MSc Marketing Analytics & Data Intelligence**
-  Paris School of Business, France
-
-* **BSc Computer Science**
-  Tansian University, Nigeria
-
----
-
-## 🛠 Technologies & Tools
-
-<p align="left">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-</p>
-
----
-
-## 📫 Contact
-
-* 📧 **Email:** [justdatawuld@gmail.com](mailto:justdatawuld@gmail.com)
-* 💼 **LinkedIn:** [divine-oguamanam](https://linkedin.com/in/divine-oguamanam-a21765337)
-* 🐦 **Twitter/X:** [@syskko](https://twitter.com/syskko)
+- Email: justdatawuld@gmail.com
+- LinkedIn: [divine-oguamanam](https://linkedin.com/in/divine-oguamanam-a21765337)
+- X: [@syskko](https://twitter.com/syskko)
