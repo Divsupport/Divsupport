@@ -1,6 +1,6 @@
 # Divine Oguamanam
 
-Freelance AI engineer and product marketing manager, working on LLM applications, retrieval and agent memory.
+Freelance AI/LLM engineer and product marketing manager, working on LLM applications, retrieval and agent memory.
 Computer Science graduate with an MSc in Marketing Analytics and Data Intelligence.
 
 ## About
