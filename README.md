@@ -1,72 +1,85 @@
 # Divine Oguamanam
 
-Freelance AI/LLM engineer and product marketing manager, working on LLM applications, retrieval and agent memory.
+I build AI applications and agents.
+
 Computer Science graduate with an MSc in Marketing Analytics and Data Intelligence.
 
-## About
+## Featured projects
 
-I studied Computer Science and then moved into data: SQL, pipelines, dashboards and analytics.
-I now build LLM-powered applications in Python. I'm mostly interested in retrieval, evaluation,
-and how AI agents keep and reuse context over long tasks.
+### AuthHound
+Checks a medical prior authorization request against a policy and shows the proof for every answer.
 
-My research question is a practical one: when does generative AI actually help an organisation
-find and reuse what it already knows, and when does it get in the way?
+**[Try it live](https://authhound.syskko.com)** · **[Code](https://github.com/Divsupport/authhound)**
 
-## Featured project
+Before some scans, a clinic must show the insurer that the patient meets its rules. AuthHound reads
+the case notes, quotes the sentence that supports each rule and lists what is missing. The AI only
+finds the evidence. Python code confirms each quote, counts the days and sends unclear answers to a person.
+
+- **99.3% right on 300 checks** with synthetic patients, compared with 62.3% for a keyword search
+- 90% right on 100 tricky checks written to break it, with 1 dangerous mistake
+- Eight languages, a demo workspace without an account, data export and account deletion
+- Python, Starlette, PostgreSQL job queue, Pydantic, Stripe in test mode, Docker, GitHub Actions
+- Gemma 4 through OpenRouter online, Ollama for local development
+
+Portfolio project with made-up patients only. Not for medical use.
 
 ### LumiLearn
-An AI study app, live at [lumilearn.syskko.com](https://lumilearn.syskko.com).
+An AI study app that turns course documents into quizzes, practice cards and a tutor.
 
-Students upload a course and get quizzes, spaced-repetition practice cards, and a tutor that
-answers from their own documents. The tutor cites the page and the exact sentence it used, and
-every citation is checked in code before it is shown.
+**[Try it live](https://lumilearn.syskko.com)** · **[Code](https://github.com/Divsupport/lumilearn)**
 
-- Python, Starlette, PostgreSQL, background workers with a database job queue
-- Hybrid retrieval (TF-IDF and multilingual embeddings, reciprocal rank fusion)
-- LLM through OpenRouter, Ollama for local development, structured output with Pydantic
-- Stripe subscriptions, email login codes, GDPR data export and account deletion
-- Docker on a VPS, GitHub Actions tests, a 42-question evaluation set for retrieval and answers
+Students upload a course and get quizzes, spaced-repetition cards, and a tutor that answers from
+their own documents. The tutor cites the page and the exact sentence it used, and code checks every
+citation before it is shown.
 
-[Repository](https://github.com/Divsupport/lumilearn)
+- Hybrid retrieval: TF-IDF and multilingual embeddings, combined with reciprocal rank fusion
+- A 42-question evaluation set for retrieval and answers
+- Stripe subscriptions, email login codes, data export and account deletion
+- Python, Starlette, PostgreSQL job queue, Pydantic, Docker, GitHub Actions
+- Gemma 4 through OpenRouter online, Ollama for local development
+
+## In progress
+
+### Knowledge graph memory for AI agents
+A Python framework that stores what an agent learns as entities and relationships, so the context
+survives across sessions. I'm working on ingestion, entity resolution, updates over time, pruning
+old memory, and measuring whether graph retrieval improves answers.
+
+Python, Neo4j, NetworkX, LLMs. Repository coming soon.
 
 ## Research
 
 **When does generative AI improve organisational knowledge retrieval?**
 Design principles for adaptive knowledge management systems.
 
-I'm looking at systems that combine retrieval-augmented generation with time-aware
-knowledge-graph memory. The aim is to keep organisational knowledge accurate as it changes,
-reduce context loss, and make answers easier to trust. The method is Design Science Research.
-
-Topics: RAG, knowledge graphs, agent memory, knowledge management, information systems.
-
-## In progress
-
-### Knowledge graph memory for AI agents
-A Python framework that stores what an agent learns as entities and relationships, so the
-context survives across sessions. Current work covers ingestion, entity resolution, updates
-over time, pruning old memory, and measuring whether graph retrieval improves answers.
-
-Stack: Python, Neo4j, NetworkX, LLMs. Repository coming soon.
+I want to know when generative AI helps an organisation find and reuse what it already knows, and
+when it gets in the way. I'm looking at systems that combine retrieval-augmented generation with
+time-aware knowledge-graph memory, to keep knowledge accurate as it changes and make answers easier
+to trust. The method is Design Science Research.
 
 ## Data projects
 
-- [RemoteOK job scraper](https://github.com/Divsupport/WEBSCRAPING-REMOTEOK.COM-PROJECT): a Python pipeline that collects, cleans and structures remote tech job listings.
-- [Telecom churn analysis](https://github.com/Divsupport/Churn-Analysis-Project-Using-SQL-server-Power-BI): SQL Server analysis and Power BI dashboards on customer churn.
-- [AdventureWorks data pipeline](https://github.com/Divsupport/AdventureWorks-Data-Engineering-Pipeline-Project): relational data processing and pipeline work on the AdventureWorks dataset.
-- [Call center operations dashboard](https://github.com/Divsupport/Project-Title-Call-Center-Operations-Dashboard-Power-BI-Analysis-for-Service-Spot): a Power BI dashboard for call volumes and staff performance.
+- [AdventureWorks data pipeline](https://github.com/Divsupport/AdventureWorks-Data-Engineering-Pipeline-Project): an Azure pipeline with Data Factory, Databricks, Synapse and Power BI.
+- RemoteOK job scraper: a Python pipeline that collects, cleans and structures remote tech job listings.
+- Telecom churn analysis: SQL Server analysis and Power BI dashboards on customer churn.
+- Call center operations dashboard: a Power BI dashboard for call volumes and staff performance.
+
+## Tools
+
+| Area | Tools |
+|---|---|
+| AI | OpenAI-compatible LLM APIs, OpenRouter, Ollama, RAG, embeddings, evaluation |
+| Backend | Python, Starlette, Pydantic, PostgreSQL, Stripe API |
+| Data | SQL, SQL Server, Power BI, Neo4j |
+| Running it | Docker, Linux, Caddy, Git, GitHub Actions |
 
 ## Education
 
 - MSc Marketing Analytics and Data Intelligence, Paris School of Business, France
 - BSc Computer Science, Tansian University, Nigeria
 
-## Tools
-
-Python, SQL, PostgreSQL, SQL Server, Power BI, Neo4j, Docker, Git, Linux, Stripe API, OpenAI-compatible LLM APIs
-
 ## Contact
 
-- Email: justdatawuld@gmail.com
+- Email: justdatawurld@gmail.com
 - LinkedIn: [divine-oguamanam](https://linkedin.com/in/divine-oguamanam-a21765337)
 - X: [@syskko](https://twitter.com/syskko)
