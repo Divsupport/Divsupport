@@ -1,6 +1,6 @@
 # Divine Oguamanam
 
-I build AI applications and agents.
+Freelance AI/LLM engineer and product marketing manager. I build AI applications and agents.
 
 Computer Science graduate with an MSc in Marketing Analytics and Data Intelligence.
 
